@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        title{
+            font-weight:bold;
+    color:#e4630d;
+    padding:0 10px;
+        }
+        .container {
+            width:70%;
+             margin:20px auto;
+            background:rgb(241, 241, 178);
+            padding:20px;
+            border-radius:10px;
+        }
+        legend{
+    font-weight:bold;
+    color:#e4630d;
+    padding:0 10px;
+}
+        label{
+    display:inline-block;
+    width:150px;
+    font-weight:bold;
+}
+        table {
+            width:100%;
+            background-color:whitesmoke;
+            border-collapse: collapse;
+        }
+        th{
+            background-color: orange;
+        }
+        th, td{
+            border:1px solid black;
+            padding:8px;
+            border
+            text-align: left;
+            border-bottom:1px solid #cccccc;
+             border-right:1px solid #cccccc;
+        }
+        .submit-btn{
+            background:#28a745;
+    color:white;
+    padding:12px 35px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+        }
+    </style>
+<head>
+    <title>Online Product form</title>
+    <h1>Online Product Form</h1>
+</head>
+<body>
+    <form>
+        <div class="container">
+    <fieldset>
+        <legend>Customer Information</legend>
+        <p><label>Customer Name:</label>
+        <input type="text"></input></p>
+
+        <p><label>Customer Email:</label>
+        <input type="text"></input></p>
+        <p><label>Customer ID:</label>
+          <input type="number" defaul="1"></input></p>
+    </fieldset>
+    </div>
+    <p></p>
+    <div  class="container">
+        <fieldset>
+            <legend>Customer Check Box</legend>
+            <table>
+                <tr>
+                    <th>
+                        Purchase
+                    </th>
+                    <th>
+                        Item Name
+                    </th>
+                    <th>
+                        Amount
+                    </th>
+                    <th>Quantity</th>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="checkbox"></input>
+                    </td>
+                    <td>Laptop</td>
+                    <td>$5,000</td>
+                    <td><input type="number" value="1"></td>
+                </tr>
+                 <tr>
+                    <td>
+                        <input type="checkbox"></input>
+                    </td>
+                    <td>iphone</td>
+                    <td>$1,000</td>
+                     <td><input type="number" value="1"></td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="checkbox"></input>
+                    </td>
+                    <td>tablet</td>
+                    <td>$1,500</td>
+                     <td><input type="number" value="1"></td>
+                </tr>
+            </table>
+        </fieldset>
+        <p></p>
+        <fieldset>
+            <legend>Payment Gateway</legend>
+            <div class="container">
+                <p><label>Online Payment</label>
+                 <input type="radio" name="pay"></input></p>
+               
+                <p><label>Cash On Delivery</label>
+                 <input type="radio" name="pay"></input></p>
+               
+                <p><label>EMI</label>
+                 <input type="radio" name="pay"></input></p>
+        
+            </div>
+        </fieldset>
+        <center><input type="submit" value="PLACE ORDER" class="submit-btn"></input></center>
+    </div>
+    </form>
+</body>
+</html>
